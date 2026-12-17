@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov 14 14:14:45 2026
+# Process ID: 48744
+# Current directory: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim
+# Command line: xsim.exe -log demo.log -mode tcl -source {xsim.dir/demo/xsim_script.tcl}
+# Log file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim/demo.log
+# Journal file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim\xsim.jou
+# Running On: ANU, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 10, Host memory: 16832 MB
+#-----------------------------------------------------------
+source xsim.dir/demo/xsim_script.tcl
+# xsim {demo} -testplusarg seed=1 -testplusarg csv=demo.csv -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+DEMO PASS mode=0 led=62
+DEMO PASS mode=1 led=6a
+DEMO PASS mode=2 led=72
+DEMO PASS mode=3 led=72
+DEMO_ALL PASS modes=4
+$finish called at time : 164080 ns : File "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_demo_tb.sv" Line 18
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Nov 14 14:14:47 2026...

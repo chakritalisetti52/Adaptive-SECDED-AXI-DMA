@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov 14 14:14:30 2026
+# Process ID: 59044
+# Current directory: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim
+# Command line: xsim.exe -log epoch.log -mode tcl -source {xsim.dir/epoch/xsim_script.tcl}
+# Log file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim/epoch.log
+# Journal file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim\xsim.jou
+# Running On: ANU, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 10, Host memory: 16832 MB
+#-----------------------------------------------------------
+source xsim.dir/epoch/xsim_script.tcl
+# xsim {epoch} -testplusarg seed=1 -testplusarg csv=epoch.csv -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+BUDGET_EPOCH PASS: refill+dispatch debit, 24/24/16-byte fragments, queue depth 1
+$finish called at time : 306 ns : File "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/budget_epoch_tb.sv" Line 61
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Nov 14 14:14:33 2026...

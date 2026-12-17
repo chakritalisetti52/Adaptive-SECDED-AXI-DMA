@@ -1,0 +1,22 @@
+Vivado Simulator v2023.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:\Users\thali\Vivado\2023.2\bin\unwrapped\win64.o\xelab.exe dma_sweep_tb -debug typical -s sweep_o1_e1 -generic_top OVERLAP_ENABLE=1 -generic_top ECC_ENABLE=1 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.fast_path_controller
+Compiling module work.adaptive_burst_controller
+Compiling module work.dma_budget_scheduler(SCHED_MODE=...
+Compiling module work.secded_64_encode
+Compiling module work.secded_64_decode
+Compiling module work.dma_fifo(DATA_WIDTH=73)
+Compiling module work.dma_burst_worker(ECC_ENABLE=1'b1...
+Compiling module work.dma_final_top(ECC_ENABLE=1'b1,OV...
+Compiling module work.axi_memory_model_stress_default
+Compiling module work.dma_sweep_tb
+Built simulation snapshot sweep_o1_e1

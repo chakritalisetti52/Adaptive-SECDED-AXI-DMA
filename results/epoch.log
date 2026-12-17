@@ -1,0 +1,5 @@
+BUDGET_EPOCH PASS: refill+dispatch debit, 24/24/16-byte fragments, queue depth 1
+- /workspace/scratch/3f631589d922/work/DMA_FINAL/tb/budget_epoch_tb.sv:61: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 306ns; walltime 0.000 s; speed 4.252 ms/s
+- Verilator: cpu 0.000 s on 1 threads; allocated 6 MB

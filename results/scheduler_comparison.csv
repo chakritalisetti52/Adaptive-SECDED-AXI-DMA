@@ -1,0 +1,4 @@
+scenario,mode0_cycles,mode1_cycles,mode2_cycles
+Urgent 32 B during normal 4 KiB,1290,50,50
+Normal 256 B during high flood,80,368,128
+Normal 4 KiB with urgent arrival,1280,1296,7757

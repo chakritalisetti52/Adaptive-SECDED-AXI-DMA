@@ -1,0 +1,9 @@
+DEMO PASS mode=0 led=62
+DEMO PASS mode=1 led=6a
+DEMO PASS mode=2 led=72
+DEMO PASS mode=3 led=72
+DEMO_ALL PASS modes=4
+- /workspace/scratch/3f631589d922/work/DMA_FINAL/tb/dma_demo_tb.sv:18: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 164us; walltime 0.032 s; speed 5.060 ms/s
+- Verilator: cpu 0.032 s on 1 threads; allocated 6 MB

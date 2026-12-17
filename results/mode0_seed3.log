@@ -1,0 +1,71 @@
+PASS mode=0 case=idle_fast_off tag=1 err=0 bytes=32 latency=16 first_wait=2 bursts=1
+PASS mode=0 case=idle_fast_on tag=1 err=0 bytes=32 latency=15 first_wait=1 bursts=1
+PASS mode=0 case=idle_fast_on tag=2 err=0 bytes=64 latency=23 first_wait=1 bursts=1
+PASS mode=0 case=idle_fast_on tag=3 err=0 bytes=72 latency=26 first_wait=2 bursts=1
+PASS mode=0 case=idle_fast_on tag=4 err=0 bytes=32 latency=16 first_wait=2 bursts=1
+PASS mode=0 case=isolated tag=1 err=0 bytes=256 latency=80 first_wait=2 bursts=2
+PASS mode=0 case=isolated tag=2 err=0 bytes=256 latency=96 first_wait=2 bursts=4
+PASS mode=0 case=isolated tag=3 err=0 bytes=256 latency=128 first_wait=2 bursts=8
+PASS mode=0 case=isolated tag=4 err=0 bytes=256 latency=208 first_wait=2 bursts=16
+PASS mode=0 case=isolated tag=5 err=0 bytes=72 latency=26 first_wait=2 bursts=1
+PASS mode=0 case=isolated tag=6 err=0 bytes=128 latency=49 first_wait=2 bursts=2
+PASS mode=0 case=isolated tag=7 err=0 bytes=128 latency=49 first_wait=2 bursts=2
+PASS mode=0 case=isolated tag=8 err=0 bytes=128 latency=57 first_wait=2 bursts=3
+PASS mode=0 case=urgent_during_4k tag=1 err=0 bytes=4096 latency=1280 first_wait=2 bursts=32
+PASS mode=0 case=urgent_during_4k tag=2 err=0 bytes=32 latency=1290 first_wait=1276 bursts=1
+PASS mode=0 case=priority_flood tag=1 err=0 bytes=256 latency=80 first_wait=2 bursts=2
+PASS mode=0 case=priority_flood tag=2 err=0 bytes=64 latency=101 first_wait=79 bursts=1
+PASS mode=0 case=priority_flood tag=3 err=0 bytes=64 latency=123 first_wait=101 bursts=1
+PASS mode=0 case=priority_flood tag=4 err=0 bytes=64 latency=145 first_wait=123 bursts=1
+PASS mode=0 case=priority_flood tag=5 err=0 bytes=64 latency=167 first_wait=145 bursts=1
+PASS mode=0 case=priority_flood tag=6 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=7 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=8 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=9 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=10 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=11 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=12 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=priority_flood tag=13 err=0 bytes=64 latency=95 first_wait=73 bursts=1
+PASS mode=0 case=invalid tag=1 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=0 case=invalid tag=2 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=0 case=invalid tag=3 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=0 case=invalid tag=4 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=0 case=invalid tag=5 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=0 case=invalid tag=6 err=0 bytes=32 latency=15 first_wait=1 bursts=1
+PASS mode=0 case=read_error_recovery tag=1 err=1 bytes=0 latency=40 first_wait=2 bursts=0
+PASS mode=0 case=read_error_recovery tag=2 err=0 bytes=128 latency=40 first_wait=2 bursts=1
+PASS mode=0 case=write_error_recovery tag=1 err=1 bytes=0 latency=40 first_wait=2 bursts=0
+PASS mode=0 case=write_error_recovery tag=2 err=0 bytes=128 latency=40 first_wait=2 bursts=1
+PASS mode=0 case=partial_error tag=1 err=1 bytes=128 latency=80 first_wait=2 bursts=1
+PASS mode=0 case=partial_error tag=2 err=0 bytes=64 latency=23 first_wait=1 bursts=1
+PASS mode=0 case=random_stalls tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=0 case=random_stalls tag=2 err=0 bytes=64 latency=45 first_wait=12 bursts=2
+PASS mode=0 case=random_stalls tag=4 err=0 bytes=176 latency=150 first_wait=43 bursts=5
+PASS mode=0 case=random_stalls tag=6 err=0 bytes=88 latency=203 first_wait=148 bursts=3
+PASS mode=0 case=random_stalls tag=8 err=0 bytes=200 latency=324 first_wait=201 bursts=7
+PASS mode=0 case=random_stalls tag=10 err=0 bytes=112 latency=366 first_wait=292 bursts=4
+PASS mode=0 case=random_stalls tag=3 err=0 bytes=120 latency=487 first_wait=412 bursts=4
+PASS mode=0 case=random_stalls tag=5 err=0 bytes=32 latency=500 first_wait=485 bursts=1
+PASS mode=0 case=random_stalls tag=12 err=0 bytes=24 latency=32 first_wait=16 bursts=1
+PASS mode=0 case=random_stalls tag=14 err=0 bytes=136 latency=102 first_wait=17 bursts=5
+PASS mode=0 case=random_stalls tag=7 err=0 bytes=144 latency=693 first_wait=603 bursts=5
+PASS mode=0 case=random_stalls tag=9 err=0 bytes=56 latency=727 first_wait=691 bursts=2
+PASS mode=0 case=random_stalls tag=16 err=0 bytes=48 latency=58 first_wait=37 bursts=1
+PASS mode=0 case=random_stalls tag=18 err=0 bytes=160 latency=111 first_wait=22 bursts=5
+PASS mode=0 case=random_stalls tag=11 err=0 bytes=168 latency=474 first_wait=367 bursts=6
+PASS mode=0 case=random_stalls tag=13 err=0 bytes=80 latency=498 first_wait=459 bursts=2
+PASS mode=0 case=random_stalls tag=20 err=0 bytes=72 latency=76 first_wait=40 bursts=1
+PASS mode=0 case=random_stalls tag=22 err=0 bytes=184 latency=139 first_wait=37 bursts=6
+PASS mode=0 case=random_stalls tag=15 err=0 bytes=192 latency=555 first_wait=445 bursts=6
+PASS mode=0 case=random_stalls tag=17 err=0 bytes=104 latency=602 first_wait=519 bursts=6
+PASS mode=0 case=random_stalls tag=24 err=0 bytes=96 latency=174 first_wait=84 bursts=6
+PASS mode=0 case=random_stalls tag=19 err=0 bytes=16 latency=487 first_wait=473 bursts=1
+PASS mode=0 case=random_stalls tag=21 err=0 bytes=128 latency=559 first_wait=448 bursts=8
+PASS mode=0 case=random_stalls tag=23 err=0 bytes=40 latency=347 first_wait=307 bursts=3
+PASS mode=0 case=after_system_reset tag=2 err=0 bytes=64 latency=23 first_wait=1 bursts=1
+OVERLAP jobs=145 enabled=1
+FINAL PASS mode=0 checked_completions=65
+- /workspace/scratch/3f631589d922/work/DMA_FINAL/tb/dma_final_tb.sv:345: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.49
+- Verilator: $finish at 46us; walltime 0.011 s; speed 4.253 ms/s
+- Verilator: cpu 0.011 s on 1 threads; allocated 7 MB

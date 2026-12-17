@@ -1,0 +1,33 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/adaptive_burst_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module adaptive_burst_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/dma_budget_scheduler.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_budget_scheduler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/dma_burst_worker.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_burst_worker
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/dma_fifo.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_fifo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/dma_final_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_final_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/fast_path_controller.sv" into library work
+INFO: [VRFC 10-311] analyzing module fast_path_controller
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/rtl/secded_64.sv" into library work
+INFO: [VRFC 10-311] analyzing module secded_64_encode
+INFO: [VRFC 10-311] analyzing module secded_64_decode
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/demo/axi_demo_ram.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_demo_ram
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/demo/dma_basys3_demo.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_basys3_demo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/axi_memory_model_stress.sv" into library work
+INFO: [VRFC 10-311] analyzing module axi_memory_model_stress
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/budget_epoch_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module budget_epoch_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_demo_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_demo_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_fault_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_fault_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_final_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_final_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_sweep_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module dma_sweep_tb
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/secded_64_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module secded_64_tb

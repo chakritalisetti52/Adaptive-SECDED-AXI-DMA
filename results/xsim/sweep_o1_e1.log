@@ -1,0 +1,133 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov 14 14:19:06 2026
+# Process ID: 46064
+# Current directory: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim
+# Command line: xsim.exe -log sweep_o1_e1.log -mode tcl -source {xsim.dir/sweep_o1_e1/xsim_script.tcl}
+# Log file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim/sweep_o1_e1.log
+# Journal file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim\xsim.jou
+# Running On: ANU, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 10, Host memory: 16832 MB
+#-----------------------------------------------------------
+source xsim.dir/sweep_o1_e1/xsim_script.tcl
+# xsim {sweep_o1_e1} -testplusarg seed=1 -testplusarg csv=sweep_o1_e1.csv -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=16 latency=13 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=24 latency=14 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=32 latency=16 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=40 latency=18 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=48 latency=20 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=56 latency=22 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=64 latency=24 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=72 latency=26 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=128 latency=40 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=256 latency=80 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=512 latency=160 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=1024 latency=320 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load0_fast0 tag=1 err=0 bytes=4096 latency=1280 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=8 latency=11 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=16 latency=12 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=24 latency=13 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=32 latency=15 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=40 latency=17 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=48 latency=19 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=56 latency=21 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=64 latency=23 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=72 latency=26 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=128 latency=40 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=256 latency=80 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=512 latency=160 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=1024 latency=320 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load0_fast1 tag=1 err=0 bytes=4096 latency=1280 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=16 latency=13 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=24 latency=14 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=32 latency=16 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=40 latency=18 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=48 latency=20 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=56 latency=22 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=64 latency=24 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=72 latency=36 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=128 latency=48 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=256 latency=96 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=512 latency=192 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=1024 latency=384 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load1_fast0 tag=1 err=0 bytes=4096 latency=1536 first_wait=2 bursts=64
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=8 latency=11 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=16 latency=12 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=24 latency=13 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=32 latency=15 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=40 latency=17 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=48 latency=19 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=56 latency=21 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=64 latency=23 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=72 latency=36 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=128 latency=48 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=256 latency=96 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=512 latency=192 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=1024 latency=384 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load1_fast1 tag=1 err=0 bytes=4096 latency=1536 first_wait=2 bursts=64
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=16 latency=13 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=24 latency=14 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=32 latency=16 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=40 latency=28 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=48 latency=29 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=56 latency=30 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=64 latency=32 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=72 latency=44 first_wait=2 bursts=3
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=128 latency=64 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=256 latency=128 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=512 latency=256 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=1024 latency=512 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load2_fast0 tag=1 err=0 bytes=4096 latency=2048 first_wait=2 bursts=128
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=8 latency=11 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=16 latency=12 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=24 latency=13 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=32 latency=15 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=40 latency=27 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=48 latency=28 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=56 latency=29 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=64 latency=31 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=72 latency=44 first_wait=2 bursts=3
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=128 latency=64 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=256 latency=128 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=512 latency=256 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=1024 latency=512 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load2_fast1 tag=1 err=0 bytes=4096 latency=2048 first_wait=2 bursts=128
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=16 latency=13 first_wait=2 bursts=1
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=24 latency=25 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=32 latency=26 first_wait=2 bursts=2
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=40 latency=38 first_wait=2 bursts=3
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=48 latency=39 first_wait=2 bursts=3
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=56 latency=51 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=64 latency=52 first_wait=2 bursts=4
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=72 latency=64 first_wait=2 bursts=5
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=128 latency=104 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=256 latency=208 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=512 latency=416 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=1024 latency=832 first_wait=2 bursts=64
+PASS mode=1 case=sweep_load3_fast0 tag=1 err=0 bytes=4096 latency=3328 first_wait=2 bursts=256
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=8 latency=11 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=16 latency=12 first_wait=1 bursts=1
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=24 latency=24 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=32 latency=25 first_wait=1 bursts=2
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=40 latency=37 first_wait=1 bursts=3
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=48 latency=38 first_wait=1 bursts=3
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=56 latency=50 first_wait=1 bursts=4
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=64 latency=51 first_wait=1 bursts=4
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=72 latency=64 first_wait=2 bursts=5
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=128 latency=104 first_wait=2 bursts=8
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=256 latency=208 first_wait=2 bursts=16
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=512 latency=416 first_wait=2 bursts=32
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=1024 latency=832 first_wait=2 bursts=64
+PASS mode=1 case=sweep_load3_fast1 tag=1 err=0 bytes=4096 latency=3328 first_wait=2 bursts=256
+SWEEP PASS overlap=1 ecc=1 checked_completions=112
+$finish called at time : 269080 ns : File "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_sweep_tb.sv" Line 263
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Nov 14 14:19:09 2026...

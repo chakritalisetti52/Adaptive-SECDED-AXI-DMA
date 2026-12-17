@@ -1,0 +1,87 @@
+#-----------------------------------------------------------
+# xsim v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov 14 14:16:30 2026
+# Process ID: 57504
+# Current directory: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim
+# Command line: xsim.exe -log sequential.log -mode tcl -source {xsim.dir/sequential/xsim_script.tcl}
+# Log file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim/sequential.log
+# Journal file: C:/Users/thali/OneDrive/Desktop/DMA_FINAL/results/xsim\xsim.jou
+# Running On: ANU, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 10, Host memory: 16832 MB
+#-----------------------------------------------------------
+source xsim.dir/sequential/xsim_script.tcl
+# xsim {sequential} -testplusarg seed=1 -testplusarg csv=sequential.csv -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+PASS mode=2 case=idle_fast_off tag=1 err=0 bytes=32 latency=21 first_wait=2 bursts=1
+PASS mode=2 case=idle_fast_on tag=1 err=0 bytes=32 latency=20 first_wait=1 bursts=1
+PASS mode=2 case=idle_fast_on tag=2 err=0 bytes=64 latency=32 first_wait=1 bursts=1
+PASS mode=2 case=idle_fast_on tag=3 err=0 bytes=72 latency=473 first_wait=2 bursts=2
+PASS mode=2 case=idle_fast_on tag=4 err=0 bytes=32 latency=21 first_wait=2 bursts=1
+PASS mode=2 case=isolated tag=1 err=0 bytes=256 latency=566 first_wait=2 bursts=2
+PASS mode=2 case=isolated tag=2 err=0 bytes=256 latency=1029 first_wait=453 bursts=4
+PASS mode=2 case=isolated tag=3 err=0 bytes=256 latency=1038 first_wait=444 bursts=8
+PASS mode=2 case=isolated tag=4 err=0 bytes=256 latency=1056 first_wait=426 bursts=16
+PASS mode=2 case=isolated tag=5 err=0 bytes=72 latency=36 first_wait=2 bursts=1
+PASS mode=2 case=isolated tag=6 err=0 bytes=128 latency=66 first_wait=2 bursts=2
+PASS mode=2 case=isolated tag=7 err=0 bytes=128 latency=344 first_wait=280 bursts=2
+PASS mode=2 case=isolated tag=8 err=0 bytes=128 latency=75 first_wait=2 bursts=3
+PASS mode=2 case=urgent_during_4k tag=2 err=0 bytes=32 latency=72 first_wait=53 bursts=1
+PASS mode=2 case=urgent_during_4k tag=1 err=0 bytes=4096 latency=7791 first_wait=2 bursts=32
+PASS mode=2 case=priority_flood tag=2 err=0 bytes=64 latency=87 first_wait=56 bursts=1
+PASS mode=2 case=priority_flood tag=3 err=0 bytes=64 latency=118 first_wait=87 bursts=1
+PASS mode=2 case=priority_flood tag=1 err=0 bytes=256 latency=180 first_wait=2 bursts=2
+PASS mode=2 case=priority_flood tag=4 err=0 bytes=64 latency=535 first_wait=504 bursts=1
+PASS mode=2 case=priority_flood tag=5 err=0 bytes=64 latency=566 first_wait=535 bursts=1
+PASS mode=2 case=priority_flood tag=6 err=0 bytes=64 latency=963 first_wait=932 bursts=1
+PASS mode=2 case=priority_flood tag=7 err=0 bytes=64 latency=963 first_wait=932 bursts=1
+PASS mode=2 case=priority_flood tag=8 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=priority_flood tag=9 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=priority_flood tag=10 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=priority_flood tag=11 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=priority_flood tag=12 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=priority_flood tag=13 err=0 bytes=64 latency=1023 first_wait=992 bursts=1
+PASS mode=2 case=invalid tag=1 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=2 case=invalid tag=2 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=2 case=invalid tag=3 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=2 case=invalid tag=4 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=2 case=invalid tag=5 err=1 bytes=0 latency=1 first_wait=1 bursts=0
+PASS mode=2 case=invalid tag=6 err=0 bytes=32 latency=20 first_wait=1 bursts=1
+PASS mode=2 case=read_error_recovery tag=1 err=1 bytes=0 latency=57 first_wait=2 bursts=0
+PASS mode=2 case=read_error_recovery tag=2 err=0 bytes=128 latency=57 first_wait=2 bursts=1
+PASS mode=2 case=write_error_recovery tag=1 err=1 bytes=0 latency=57 first_wait=2 bursts=0
+PASS mode=2 case=write_error_recovery tag=2 err=0 bytes=128 latency=57 first_wait=2 bursts=1
+PASS mode=2 case=partial_error tag=1 err=1 bytes=128 latency=114 first_wait=2 bursts=1
+PASS mode=2 case=partial_error tag=2 err=0 bytes=64 latency=32 first_wait=1 bursts=1
+PASS mode=2 case=random_stalls tag=1 err=0 bytes=8 latency=12 first_wait=2 bursts=1
+PASS mode=2 case=random_stalls tag=2 err=0 bytes=64 latency=58 first_wait=12 bursts=2
+PASS mode=2 case=random_stalls tag=3 err=0 bytes=120 latency=198 first_wait=97 bursts=4
+PASS mode=2 case=random_stalls tag=5 err=0 bytes=32 latency=216 first_wait=196 bursts=1
+PASS mode=2 case=random_stalls tag=4 err=0 bytes=176 latency=630 first_wait=56 bursts=8
+PASS mode=2 case=random_stalls tag=7 err=0 bytes=144 latency=673 first_wait=214 bursts=7
+PASS mode=2 case=random_stalls tag=9 err=0 bytes=56 latency=709 first_wait=671 bursts=1
+PASS mode=2 case=random_stalls tag=6 err=0 bytes=88 latency=1063 first_wait=628 bursts=3
+PASS mode=2 case=random_stalls tag=11 err=0 bytes=168 latency=918 first_wait=524 bursts=4
+PASS mode=2 case=random_stalls tag=13 err=0 bytes=80 latency=562 first_wait=484 bursts=5
+PASS mode=2 case=random_stalls tag=15 err=0 bytes=192 latency=621 first_wait=127 bursts=12
+PASS mode=2 case=random_stalls tag=8 err=0 bytes=200 latency=2047 first_wait=1061 bursts=10
+PASS mode=2 case=random_stalls tag=10 err=0 bytes=112 latency=2085 first_wait=2002 bursts=3
+PASS mode=2 case=random_stalls tag=17 err=0 bytes=104 latency=168 first_wait=84 bursts=4
+PASS mode=2 case=random_stalls tag=19 err=0 bytes=16 latency=101 first_wait=85 bursts=1
+PASS mode=2 case=random_stalls tag=12 err=0 bytes=24 latency=1947 first_wait=1922 bursts=2
+PASS mode=2 case=random_stalls tag=21 err=0 bytes=128 latency=153 first_wait=78 bursts=2
+PASS mode=2 case=random_stalls tag=14 err=0 bytes=136 latency=2017 first_wait=1512 bursts=4
+PASS mode=2 case=random_stalls tag=16 err=0 bytes=48 latency=1060 first_wait=1031 bursts=1
+PASS mode=2 case=random_stalls tag=23 err=0 bytes=40 latency=122 first_wait=79 bursts=3
+PASS mode=2 case=random_stalls tag=18 err=0 bytes=160 latency=1559 first_wait=977 bursts=10
+PASS mode=2 case=random_stalls tag=20 err=0 bytes=72 latency=1578 first_wait=1123 bursts=5
+PASS mode=2 case=random_stalls tag=22 err=0 bytes=184 latency=1632 first_wait=1073 bursts=12
+PASS mode=2 case=random_stalls tag=24 err=0 bytes=96 latency=2086 first_wait=1603 bursts=6
+PASS mode=2 case=after_system_reset tag=2 err=0 bytes=64 latency=32 first_wait=1 bursts=1
+OVERLAP jobs=0 enabled=0
+FINAL PASS mode=2 checked_completions=65
+$finish called at time : 210210 ns : File "C:/Users/thali/OneDrive/Desktop/DMA_FINAL/tb/dma_final_tb.sv" Line 345
+exit
+INFO: [Common 17-206] Exiting xsim at Sat Nov 14 14:16:32 2026...

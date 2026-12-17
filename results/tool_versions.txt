@@ -1,0 +1,8 @@
+Python 3.12.14
+Platform Linux-6.18.57-x86_64-with-glibc2.41
+verilator wheel 5.48.0
+g++ (Debian 14.2.0-19) 14.2.0
+GNU Make 4.4.1
+Verilator launcher: rev vUNKNOWN-built20260516-4e853d8
+Generated simulator banner: Verilator 5.49
+Vivado: unavailable; no Vivado commands executed

@@ -1,0 +1,45 @@
+# Vivado / Xilinx generated files and project workspaces
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.gen/
+vivado_project/
+*.jou
+*.pb
+*.wdb
+*.dcp
+*.bit
+*.ltx
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+
+# Compiled simulation and build outputs
+obj_dir/
+build/
+dist/
+*.exe
+*.o
+*.a
+*.so
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.bak
+*~
